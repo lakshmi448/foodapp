@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery UX Redesign",
+  "description": "An interactive minimalist playground and case study showcasing a light-themed food delivery UX redesign with clean layout, ordering dashboard, event portal, and active tracking components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
